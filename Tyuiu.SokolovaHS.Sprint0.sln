@@ -7,6 +7,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Task0", "Task0", "{02EA681E
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.SokolovaHS.Sprint0.Task0.V0", "Tyuiu.SokolovaHS.Sprint0.Task0.V0\Tyuiu.SokolovaHS.Sprint0.Task0.V0.csproj", "{32781A62-B02E-4694-80DF-17F1C1F6E276}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Task1", "Task1", "{1EAEA2FD-9152-4E96-85E7-E920F1D9A13D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.SokolovaHS.Sprint0.Task1.V0", "Tyiui.SokolovaHS.Task1.V0\Tyuiu.SokolovaHS.Sprint0.Task1.V0.csproj", "{4F0D3ACB-F77D-4ACE-837F-206EC7D77FB5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -17,12 +21,17 @@ Global
 		{32781A62-B02E-4694-80DF-17F1C1F6E276}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{32781A62-B02E-4694-80DF-17F1C1F6E276}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{32781A62-B02E-4694-80DF-17F1C1F6E276}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F0D3ACB-F77D-4ACE-837F-206EC7D77FB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F0D3ACB-F77D-4ACE-837F-206EC7D77FB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F0D3ACB-F77D-4ACE-837F-206EC7D77FB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F0D3ACB-F77D-4ACE-837F-206EC7D77FB5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{32781A62-B02E-4694-80DF-17F1C1F6E276} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{4F0D3ACB-F77D-4ACE-837F-206EC7D77FB5} = {1EAEA2FD-9152-4E96-85E7-E920F1D9A13D}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {708E8E16-B330-4BBC-8AED-8BE6016AA63E}
